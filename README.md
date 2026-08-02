@@ -2,7 +2,7 @@
 - 👀 I’m interested in earning money
 - 🌱 I’m currently learning how to make money
 - 💞️ I’m looking to collaborate on nothing
-- 📫 How to reach me on Instagram (ans_tw.ee.ts_01) 
+- 📫 How to reach me on Instagram (2anas_005) 
 - 😄 Pronouns:) 
 - ⚡ Fun fact: no one hates money
 
